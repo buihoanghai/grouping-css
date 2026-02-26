@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/buihoanghai/grouping-css#readme",
   "dependencies": {
-    "jasmine": "^3.4.0",
+    "jasmine": "^3.6.1",
     "ramda": "^0.26.1"
   }
 }
